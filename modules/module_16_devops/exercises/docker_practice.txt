@@ -1,0 +1,11 @@
+# Exercise: Dockerize an App
+
+"""
+1. Create a file named `Dockerfile` in this directory.
+2. It should base off `python:3.10-slim`.
+3. It should copy `app.py` (create a dummy one) into `/app`.
+4. It should install `flask` via pip.
+5. It should run `python app.py` on startup.
+
+Write the content of your Dockerfile below as a comment for practice.
+"""

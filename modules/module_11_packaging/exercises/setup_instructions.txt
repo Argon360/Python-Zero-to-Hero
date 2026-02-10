@@ -1,0 +1,14 @@
+# Exercise: Project Structure Setup
+
+"""
+This exercise is a manual setup task.
+
+1. Create a new directory named `my_package`.
+2. Inside it, create a `src` folder and a `tests` folder.
+3. Initialize a poetry project: `poetry init`.
+4. Add `requests` as a dependency: `poetry add requests`.
+5. Create a simple script in `src/main.py` that uses requests.
+6. Run it using `poetry run python src/main.py`.
+
+Save the `pyproject.toml` content you generated into a file named `sample_pyproject.toml` in this directory.
+"""
